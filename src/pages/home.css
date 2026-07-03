@@ -1,0 +1,80 @@
+body {
+    margin: 0;
+    background-color: #1f1f1f;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 50px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    justify-content: flex-start;
+}
+
+.logo {
+    height: 80px;
+    width: auto;
+}
+
+.brand-name {
+    color: #1e90ff;
+    font-size: 48px;
+    font-weight: 400;
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+.heading h1 {
+    color: #1e90ff;
+
+    text-align: center;
+
+    font-size: 70px;
+
+    font-weight: 400;
+}
+
+.button-row {
+    display: flex;
+    gap: 28px;
+    margin-bottom: 60px;
+    justify-content: center;
+    width: 100%;
+}
+
+.action-btn {
+    min-width: 180px;
+    padding: 18px 32px;
+    border: 2px solid transparent;
+    border-radius: 999px;
+    color: #ffffff;
+    background: linear-gradient(135deg, #1e90ff 0%, #60a5fa 100%);
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+}
+
+.action-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 18px 35px rgba(30, 144, 255, 0.28);
+    filter: brightness(1.05);
+}
+
+.action-btn:active {
+    transform: translateY(0);
+}
